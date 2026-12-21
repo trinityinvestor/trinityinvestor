@@ -1,6 +1,6 @@
 # Ilya Paveliev
 
-My mission is to accelerate the ascent in global living standards through sovereign technology. I’m a multidisciplinary founder who thrives on solving complex problems.
+My mission is to accelerate the ascent in global living standards through sovereign technology.
 
 Co-founder of Hologram Technologies. Founding member of the UOR Foundation.
 
