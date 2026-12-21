@@ -1,5 +1,7 @@
 # Ilya Paveliev
 
+My mission is to accelerate the ascent in global living standards through sovereign technology. I’m a multidisciplinary founder who thrives on solving complex problems.
+
 Co-founder of Hologram Technologies. Founding member of the UOR Foundation.
 
 [ilyapaveliev.com](https://ilyapaveliev.com) · [gethologram.ai](https://gethologram.ai) · [uor.foundation](https://uor.foundation) · [holohub.io](https://holohub.io) · [LinkedIn](https://www.linkedin.com/in/trinityinvestor/) · [X](https://x.com/TrinityInvestor)
