@@ -2,7 +2,7 @@
 
 Co-founder of Hologram Technologies. Founding member of the UOR Foundation.
 
-[ilyapaveliev.com](https://ilyapaveliev.com) · [LinkedIn](https://www.linkedin.com/in/trinityinvestor/) · [X](https://x.com/TrinityInvestor)
+[ilyapaveliev.com](https://ilyapaveliev.com) · [gethologram.ai](https://gethologram.ai) · [uor.foundation](https://uor.foundation) · [holohub.io](https://holohub.io) · [LinkedIn](https://www.linkedin.com/in/trinityinvestor/) · [X](https://x.com/TrinityInvestor)
 
 ## Hologram
 
